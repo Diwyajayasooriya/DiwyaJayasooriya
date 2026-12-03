@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:15121C,55:2E2939,100:BEA2F9&text=Diwyanjali%20Jayasooriya&fontColor=EDEFF4&fontSize=46&fontAlignY=36&desc=Computer%20Engineering%20%E2%80%A2%20University%20of%20Peradeniya&descAlignY=58&descSize=17&animation=fadeIn" alt="Diwyanjali Jayasooriya — Computer Engineering, University of Peradeniya" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&height=200&color=0:15121C,60:2E2939,100:BEA2F9&reversal=true&text=Diwyanjali%20Jayasooriya&fontColor=EDEFF4&fontSize=44&fontAlign=38&fontAlignY=34&desc=Computer%20Engineering%20%E2%80%A2%20University%20of%20Peradeniya&descAlign=38&descAlignY=56&descSize=16&animation=fadeIn" alt="Diwyanjali Jayasooriya — Computer Engineering, University of Peradeniya" />
 </p>
 
 <p align="center">
@@ -67,15 +67,11 @@ Final-year **Computer Engineering** undergraduate at the **University of Peraden
 
 ---
 
-### 📊 GitHub activity
+### ✨ Highlights
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Diwyajayasooriya&show_icons=true&hide_border=true&bg_color=15121C&title_color=BEA2F9&icon_color=FF8A6B&text_color=EDEFF4&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diwyajayasooriya&layout=compact&hide_border=true&bg_color=15121C&title_color=BEA2F9&text_color=EDEFF4" alt="Top languages" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:BEA2F9,45:2E2939,100:15121C" alt="" />
+  <img src="https://img.shields.io/badge/IEEE%20ICEEET%202026-Paper%20presented-BEA2F9?style=for-the-badge&labelColor=15121C" alt="IEEE ICEEET 2026 paper presented" />
+  <img src="https://img.shields.io/badge/ADNAVRA-Software%20intern-FF8A6B?style=for-the-badge&labelColor=15121C" alt="Software intern at ADNAVRA" />
+  <img src="https://img.shields.io/badge/Client%20websites-2-7EEBC0?style=for-the-badge&labelColor=15121C" alt="2 client websites" />
+  <img src="https://img.shields.io/badge/Coursera-5%20certificates-2E2939?style=for-the-badge&labelColor=15121C" alt="5 Coursera certificates" />
 </p>
