@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&height=200&color=0:15121C,60:2E2939,100:BEA2F9&reversal=true&text=Diwyanjali%20Jayasooriya&fontColor=EDEFF4&fontSize=44&fontAlign=38&fontAlignY=34&desc=Computer%20Engineering%20%E2%80%A2%20University%20of%20Peradeniya&descAlign=38&descAlignY=56&descSize=16&animation=fadeIn" alt="Diwyanjali Jayasooriya — Computer Engineering, University of Peradeniya" />
+  <img src="./banner.svg" width="100%" alt="Diwyanjali Jayasooriya — Computer Engineering, University of Peradeniya" />
 </p>
 
 <p align="center">
